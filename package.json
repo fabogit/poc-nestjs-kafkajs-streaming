@@ -57,7 +57,7 @@
     }
   },
   "license": "UNLICENSED",
-  "name": "nestjs-kafkajs",
+  "name": "poc-nestjs-kafkajs-streaming",
   "private": true,
   "scripts": {
     "build": "nest build",
