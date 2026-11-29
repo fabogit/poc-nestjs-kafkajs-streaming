@@ -1,4 +1,4 @@
-# poc-nestjs-kafkajs-streaming
+# nestjs-kafkajs-streaming
 
 > A specialized NestJS event-streaming microservice implementing low-level KafkaJS integration, automated retry policies via `async-retry`, and a MongoDB-backed Dead Letter Queue (DLQ) fallback pattern.
 
@@ -8,7 +8,7 @@
 
 ## 📌 Architecture & Overview
 
-`nestjs-kafkajs` serves as an architectural proof-of-concept for integrating Apache Kafka into NestJS without relying on the high-level `@nestjs/microservices` transport abstraction. Instead, it encapsulates the official `kafkajs` client within native NestJS dependency injection, lifecycle hooks, and configuration providers to gain fine-grained control over producer pooling, consumer loop execution, retry backoff, and DLQ persistence.
+`nestjs-kafkajs-streaming` serves as an architectural proof-of-concept for integrating Apache Kafka into NestJS without relying on the high-level `@nestjs/microservices` transport abstraction. Instead, it encapsulates the official `kafkajs` client within native NestJS dependency injection, lifecycle hooks, and configuration providers to gain fine-grained control over producer pooling, consumer loop execution, retry backoff, and DLQ persistence.
 
 ```
                                       +-----------------------------------------+
